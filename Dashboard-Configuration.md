@@ -1,5 +1,3 @@
-# Dashboard Configuration
-
 The actual dashboard configuration is loaded in the ui-lovelace.yaml file. This causes the standard dashboard to be overwritten with the customized dashboard.
 
 This is achieved by the line
