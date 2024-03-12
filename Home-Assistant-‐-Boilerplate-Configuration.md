@@ -1,5 +1,3 @@
-# Home Assistant - Boilerplate Configuration
-
 This scripts represent a start for using Home Assistant with a customized dashboard and theme.
 
 Feel free to change it to your needs. You are welcome to contribute.
